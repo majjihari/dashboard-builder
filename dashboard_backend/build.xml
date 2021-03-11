@@ -88,4 +88,10 @@
     </zip>
     <delete file="${store.dir}/temp_final.jar"/>
 </target>
+
+<target name="gitAllInOneStartApi">
+  <exec executable="node" dir="." failonerror="false">
+    <arg value="service"/>
+  </exec>
+</target>
 </project>
